@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Kos Saya",
+    "slug": "kos-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.namakamu.kosapp",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#2563eb",
+        "foregroundImage": "./assets/icon.png"
+        
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "22d75977-dac9-4972-9a8a-7fd1465ad5d0"
+      }
+    }
+  }
+}
